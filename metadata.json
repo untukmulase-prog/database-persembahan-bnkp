@@ -1,0 +1,6 @@
+{
+  "name": "CATATAN PERSEMBAHAN BNKP JEMAAT DIMA MUZOI RESORT 34",
+  "description": "Aplikasi profesional pencatatan persembahan mingguan (A–H), bukti tanda terima persembahan, rekapitulasi laporan, cetak pratinjau, dan ekspor Excel XLSX untuk BNKP Jemaat Dima Muzoi Resort 34.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
